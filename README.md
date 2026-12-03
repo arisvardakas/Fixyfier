@@ -28,8 +28,7 @@
   <a href="https://fixyfier.com"><b>Website</b></a> &nbsp;&middot;&nbsp;
   <a href="https://fixyfier.com/documentation/"><b>Documentation</b></a> &nbsp;&middot;&nbsp;
   <a href="https://fixyfier.com/troubleshooting/"><b>Guides</b></a> &nbsp;&middot;&nbsp;
-  <a href="https://fixyfier.com/CHANGELOG.txt"><b>What's New</b></a> &nbsp;&middot;&nbsp;
-  <a href="https://fixyfier.com/#support"><b>Support</b></a>
+  <a href="https://fixyfier.com/CHANGELOG.txt"><b>What's New</b></a>
 </p>
 
 <p align="center">
