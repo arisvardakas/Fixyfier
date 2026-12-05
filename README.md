@@ -7,7 +7,7 @@
 <h1 align="center">Fixyfier</h1>
 
 <p align="center">
-  <b>Technician-grade Windows repair &amp; maintenance — no bloat, no placebo tweaks, no noise.</b><br/>
+  <b>Technician-grade Windows repair &amp; maintenance - no bloat, no placebo tweaks, no noise.</b><br/>
   Every task is a documented Windows command, and you see it before it runs.
 </p>
 
@@ -43,9 +43,9 @@
 ## Why Fixyfier
 
 Most "optimization" tools are bloated, noisy, or full of tweaks that do nothing.
-Fixyfier collects the repair tools Windows already ships with — DISM, SFC, CHKDSK, the
+Fixyfier collects the repair tools Windows already ships with - DISM, SFC, CHKDSK, the
 built-in troubleshooters, the network stack commands, winget, Windows Update and dozens of
-buried settings — puts them one click away, and adds the answers Windows keeps in its own
+buried settings - puts them one click away, and adds the answers Windows keeps in its own
 records: why the PC is slow, what crashed, what changed, what got worse, where the space went.
 Its tests then show how the PC really holds up under load.
 
@@ -81,13 +81,13 @@ online in this session, and why.
 <td width="33%" valign="top">
 
 ### 🖥️ Dashboard
-What the machine is — with its serial number, model and battery health — live gauges, **Quick Actions** for everyday tasks in one click, a **System Health** card and your latest test results. Plus the **System Check-up**, and **Layouts**: desktop icons and windows saved to scale across every screen and virtual desktop, restored with a keyboard shortcut or by themselves.
+What the machine is - with its serial number, model and battery health - live gauges, **Quick Actions** for everyday tasks in one click, a **System Health** card and your latest test results. Plus the **System Check-up**, and **Layouts**: desktop icons and windows saved to scale across every screen and virtual desktop, restored with a keyboard shortcut or by themselves.
 
 </td>
 <td width="33%" valign="top">
 
 ### ⭐ Favorites &amp; Routines
-Star any task to pin it, run the first nine with `Ctrl+1`–`Ctrl+9`, and chain tasks into named routines — run with one click, on a schedule, or from the notification area. Save a routine as a **fix file** to send to someone else's PC.
+Star any task to pin it, run the first nine with `Ctrl+1` to `Ctrl+9`, and chain tasks into named routines - run with one click, on a schedule, or from the notification area. Save a routine as a **fix file** to send to someone else's PC.
 
 </td>
 <td width="33%" valign="top">
@@ -101,19 +101,19 @@ What Windows has recorded about this PC, drawn so you can see it: **What Changed
 <td valign="top">
 
 ### 🧪 Tests
-Tests that only measure and change nothing: **GPU Stress Test**, **Throttling Detective**, **Memory Check**, **Before &amp; After**, **Frame Times**, **Wi-Fi Walk Test**, **Audio Crackle &amp; Stutter Detective**, **What's Thrashing the Disk** and **Mouse &amp; Keyboard Check** — each with what the result usually means and what helps most.
+Tests that only measure and change nothing: **GPU Stress Test**, **Throttling Detective**, **Memory Check**, **Before &amp; After**, **Frame Times**, **Wi-Fi Walk Test**, **Audio Crackle &amp; Stutter Detective**, **What's Thrashing the Disk** and **Mouse &amp; Keyboard Check** - each with what the result usually means and what helps most.
 
 </td>
 <td valign="top">
 
 ### 🔧 Fix &amp; Repair
-One Fix pass, DISM, SFC, CHKDSK, the icon and search caches, **Fix Hardware Detection Issues** (why a drive or USB device stays hidden), undoing other tools' damage, and every built-in troubleshooter — grouped by what is broken.
+One Fix pass, DISM, SFC, CHKDSK, the icon and search caches, **Fix Hardware Detection Issues** (why a drive or USB device stays hidden), undoing other tools' damage, and every built-in troubleshooter - grouped by what is broken.
 
 </td>
 <td valign="top">
 
 ### 🧹 Cleanup &amp; Optimize
-Temp files, the Recycle Bin, Teams and Outlook caches, `Windows.old`, restore points, Storage Sense and community cleaning rules that remember what you chose — always with a dry run first.
+Temp files, the Recycle Bin, Teams and Outlook caches, `Windows.old`, restore points, Storage Sense and community cleaning rules that remember what you chose - always with a dry run first.
 
 </td>
 </tr>
@@ -121,13 +121,13 @@ Temp files, the Recycle Bin, Teams and Outlook caches, `Windows.old`, restore po
 <td valign="top">
 
 ### 🛠️ System Tools
-Specifications and drive health, Windows Features, **Explorer &amp; Taskbar** switches, **Set Services to Manual** with Put Back, a PC report, moving to a new PC, and **Windows Image Creator** — a clean Windows ISO without the extras you untick, written straight to a USB drive if you like.
+Specifications and drive health, Windows Features, **Explorer &amp; Taskbar** switches, **Set Services to Manual** with Put Back, a PC report, moving to a new PC, and **Windows Image Creator** - a clean Windows ISO without the extras you uncheck, written straight to a USB drive if you like.
 
 </td>
 <td valign="top">
 
 ### 🪟 Windows Tools
-Dozens of Windows consoles and pages one click away — Event Viewer, Device Manager, Registry Editor, Services, Task Manager — and the classic Control Panel windows people still look for, from System Properties to Credential Manager.
+Dozens of Windows consoles and pages one click away - Event Viewer, Device Manager, Registry Editor, Services, Task Manager - and the classic Control Panel windows people still look for, from System Properties to Credential Manager.
 
 </td>
 <td valign="top">
@@ -147,13 +147,13 @@ Your IP addresses, Wi-Fi details, sharing Wi-Fi with a QR code, ping, traceroute
 <td valign="top">
 
 ### 🔄 Updates
-**Install Apps** (a list of popular programs plus winget's whole catalogue, with app lists to export and import), app updates, **Update Drivers** from Windows Update — never an older one — and **Windows Update Settings**: pause, delay or stay on this version.
+**Install Apps** (a list of popular programs plus winget's whole catalog, with app lists to export and import), app updates, **Update Drivers** from Windows Update - never an older one - and **Windows Update Settings**: pause, delay or stay on this version.
 
 </td>
 <td valign="top">
 
 ### 📁 Files &amp; Folders
-Force-delete, unlock, lock, hide, repair permissions, get back an older version, check a file's fingerprint, and **Eject a Drive** that names the program holding it — most of them also in File Explorer's right-click menu.
+Force-delete, unlock, lock, hide, repair permissions, get back an older version, check a file's fingerprint, and **Eject a Drive** that names the program holding it - most of them also in File Explorer's right-click menu.
 
 </td>
 </tr>
@@ -167,13 +167,13 @@ Every app in one fast list with sizes, multi-select uninstall, Reset and Repair,
 <td valign="top">
 
 ### 🎮 Gaming
-**Game Session** sets the PC up for playing in one click — power plan, updates paused, Game Mode, background programs closed — and **End Game Session** puts back exactly what it changed. With the gaming switches that make a measurable difference, and no fake "FPS boosts".
+**Game Session** sets the PC up for playing in one click - power plan, updates paused, Game Mode, background programs closed - and **End Game Session** puts back exactly what it changed. With the gaming switches that make a measurable difference, and no fake "FPS boosts".
 
 </td>
 <td valign="top">
 
 ### 📜 Scripts &amp; MyTools
-Generate a cleanup batch file, build your own, or run your `.bat`, `.cmd`, `.ps1` and `.vbs` files with the rights Fixyfier already has — and **fixyfier-cli**, Fixyfier from the command line.
+Generate a cleanup batch file, build your own, or run your `.bat`, `.cmd`, `.ps1` and `.vbs` files with the rights Fixyfier already has - and **fixyfier-cli**, Fixyfier from the command line.
 
 </td>
 </tr>
@@ -187,13 +187,13 @@ Questions about this PC as it is now, answered from Windows' own records, many w
 <td valign="top">
 
 ### 🕵️ PC Detective
-Investigations into what really happened: **What Got Worse, and Why?**, **Did It Help?**, **Rewind to the Day It Worked**, **Catch It in the Act**, **Hand It Over Sealed**, **Watch an Install**, **How Used Is This PC?**, a monthly **PC Health Letter** — and *I Think I Was Scammed*.
+Investigations into what really happened: **What Got Worse, and Why?**, **Did It Help?**, **Rewind to the Day It Worked**, **Catch It in the Act**, **Hand It Over Sealed**, **Watch an Install**, **How Used Is This PC?**, a monthly **PC Health Letter** - and *I Think I Was Scammed*.
 
 </td>
 <td valign="top">
 
 ### 📚 Troubleshooting Guides
-Every fixyfier.com guide in the app, each section with a short moving picture and buttons that check this PC first — and a search that understands symptoms: type or say *no sound* and it finds the audio repair.
+Every fixyfier.com guide in the app, each section with a short moving picture and buttons that check this PC first - and a search that understands symptoms: type or say *no sound* and it finds the audio repair.
 
 </td>
 </tr>
@@ -207,7 +207,7 @@ Every fixyfier.com guide in the app, each section with a short moving picture an
 
 - **Every command is shown before it runs.** Advanced tasks print the exact command line.
 - **There is always a way back.** An advanced task asks Windows for a restore point first, and Your Changes can undo what Fixyfier changed.
-- **The right order, suggested.** *Run This First* offers what a task works best after — the image repair before system files, fresh definitions before a scan — and the lighter fix before a full network or update reset.
+- **The right order, suggested.** *Run This First* offers what a task works best after - the image repair before system files, fresh definitions before a scan - and the lighter fix before a full network or update reset.
 - **Try before you keep.** Any switch can be turned on *on trial*: next time Fixyfier opens, it asks whether to keep it, with how the PC has done since.
 - **Unknown is a real answer.** Anything Fixyfier could not read says so, rather than showing green or zero.
 - **Tests only measure.** A test changes nothing on the PC, stops by itself at its limits, and says what its result usually means.
@@ -220,11 +220,11 @@ Every fixyfier.com guide in the app, each section with a short moving picture an
 
 ## Finding your way
 
-- **Search, typed or spoken.** Type a task's name or what is wrong — with *"Did you mean…?"* for typos — or click the microphone and say it. On Windows 11, Windows' own voice typing listens; on Windows 10, Windows' offline speech recognition does, and nothing leaves the PC.
+- **Search, typed or spoken.** Type a task's name or what is wrong - with *"Did you mean…?"* for typos - or click the microphone and say it. On Windows 11, Windows' own voice typing listens; on Windows 10, Windows' offline speech recognition does, and nothing leaves the PC.
 - **Explain This Screen** (the lightbulb, `F1` or `Ctrl+/`) says in two plain sentences what the screen you are on is for, and suggests where to start when something is wrong.
 - **Help** (`Ctrl+H`) has a short moving picture for each topic, drawn in your language and theme, and *Show Me* lights up the real control in the window.
-- **Quick Actions** on the Dashboard start everyday tasks in one click — a restore point, Fix, Update Drivers, a quick scan, Eject a Drive and more.
-- **The top bar** keeps Fixyfier's own things on every screen — Settings, language, theme, Accessibility, File Explorer settings, Keep Awake, Schedule Shutdown, Power, Help — and **Customize** shows or hides any icon or screen.
+- **Quick Actions** on the Dashboard start everyday tasks in one click - a restore point, Fix, Update Drivers, a quick scan, Eject a Drive and more.
+- **The top bar** keeps Fixyfier's own things on every screen - Settings, language, theme, Accessibility, File Explorer settings, Keep Awake, Schedule Shutdown, Power, Help - and **Customize** shows or hides any icon or screen.
 - **Start with Windows**, minimized to the notification area, so Eject a Drive, layout shortcuts and the low-space notices work from the moment you sign in.
 
 ---
@@ -307,7 +307,7 @@ Fixyfier runs as administrator, because most of what it does requires it.
 ## MyTools
 
 Drop a `.bat`, `.cmd`, `.ps1` or `.vbs` file into `Documents\Fixyfier\MyTools` and it appears
-as a card straight away — no restart, no right-click, no execution-policy detour. Fixyfier is
+as a card right away - no restart, no right-click, no execution-policy detour. Fixyfier is
 already elevated, so your script runs elevated.
 
 The same unlock brings **fixyfier-cli**, Fixyfier from the command line: run your routines,
