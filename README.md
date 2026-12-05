@@ -28,6 +28,7 @@
   <a href="https://fixyfier.com"><b>Website</b></a> &nbsp;&middot;&nbsp;
   <a href="https://fixyfier.com/documentation/"><b>Documentation</b></a> &nbsp;&middot;&nbsp;
   <a href="https://fixyfier.com/troubleshooting/"><b>Guides</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://fixyfier.com/windows-explained/"><b>Windows Explained</b></a> &nbsp;&middot;&nbsp;
   <a href="https://fixyfier.com/CHANGELOG.txt"><b>What's New</b></a>
 </p>
 
@@ -338,6 +339,7 @@ no subscription, no tiers, and every other feature of Fixyfier works exactly the
 <p align="center">
   <sub><a href="https://fixyfier.com/documentation/">Documentation</a> &middot;
   <a href="https://fixyfier.com/troubleshooting/">Troubleshooting Guides</a> &middot;
+  <a href="https://fixyfier.com/windows-explained/">Windows Explained</a> &middot;
   <a href="https://fixyfier.com/CHANGELOG.txt">What's New</a> &middot;
   <a href="https://fixyfier.com">fixyfier.com</a></sub>
 </p>
