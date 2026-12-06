@@ -33,6 +33,10 @@
 </p>
 
 <p align="center">
+  <sub>Fixyfier is free to use, but it is not open source. This repository holds its landing page, license and version file, not its source code.</sub>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/img/fixyfier-dark-mode-interface.png">
     <img src="assets/img/fixyfier-light-mode-interface.png" alt="The Fixyfier dashboard" width="820">
